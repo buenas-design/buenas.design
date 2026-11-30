@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Blog da Buenas Design Studio (português)</title>
+<link>https://buenas.design/br/blog/</link>
+<atom:link href="https://buenas.design/br/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<description>O blog da Buenas Design Studio, escrito pela Julia Sonda: anotações da estrada sobre estratégia de marca, identidade visual e design para empreendedoras.</description>
+<language>pt-BR</language>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+<title>9 itens que toda identidade visual precisa ter (além do logo)</title>
+<link>https://buenas.design/br/blog/o-que-inclui-uma-identidade-visual/</link>
+<guid isPermaLink="true">https://buenas.design/br/blog/o-que-inclui-uma-identidade-visual/</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+<dc:creator>Julia Sonda</dc:creator>
+<category>Identidade visual</category>
+<description>Logo, cores, fontes, manual da marca e mais: veja tudo o que uma identidade visual completa precisa ter e descubra o que está faltando na sua.</description>
+</item>
+<item>
+<title>7 sinais de que a sua marca está atrapalhando o seu negócio</title>
+<link>https://buenas.design/br/blog/sinais-de-que-sua-marca-precisa-de-rebranding/</link>
+<guid isPermaLink="true">https://buenas.design/br/blog/sinais-de-que-sua-marca-precisa-de-rebranding/</guid>
+<pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+<dc:creator>Julia Sonda</dc:creator>
+<category>Rebranding</category>
+<description>O seu negócio cresceu, mudou ou encontrou o público certo, mas a marca ficou para trás. Veja como saber se chegou a hora do rebranding, ou se um refresh basta.</description>
+</item>
+<item>
+<title>Não crie um logo antes de responder estas 5 perguntas</title>
+<link>https://buenas.design/br/blog/estrategia-de-marca-antes-do-logo/</link>
+<guid isPermaLink="true">https://buenas.design/br/blog/estrategia-de-marca-antes-do-logo/</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+<dc:creator>Julia Sonda</dc:creator>
+<category>Estratégia de marca</category>
+<description>Quase todo mundo chega pedindo um logo. Mas antes dele vem a estratégia de marca: cinco perguntas sobre para quem é a sua marca, o que ela tem de diferente e para onde o seu negócio vai.</description>
+</item>
+<item>
+<title>Não, a gente não vai fazer exatamente o que você quer</title>
+<link>https://buenas.design/br/blog/contratar-designer-de-marca/</link>
+<guid isPermaLink="true">https://buenas.design/br/blog/contratar-designer-de-marca/</guid>
+<pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+<dc:creator>Julia Sonda</dc:creator>
+<category>Trabalhando juntas</category>
+<description>E isso é ótimo. O papel da designer de marca não é seguir o seu gosto, é guiar a marca para um lugar melhor. Veja como isso funciona na prática.</description>
+</item>
+</channel>
+</rss>

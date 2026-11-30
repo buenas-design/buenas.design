@@ -443,7 +443,7 @@ function renderLang() {
         ${['p', 'h2', 'list', 'quote', 'img'].map((k) => `<button class="btn btn--ghost btn--small" data-act="add" data-type="${k}">+ ${e(t(`b_${k}`))}</button>`).join('')}
       </div>
       <details class="seo"${l.seo_title || l.description ? ' open' : ''}><summary>${e(t('seo'))}</summary>
-        ${field(t('seo_title'), `<input data-l="seo_title" value="${e(l.seo_title)}" maxlength="90">`, e(t('seo_title_hint')), `<small class="count" data-count="seo_title"></small>`)}
+        ${field(t('seo_title'), `<input data-l="seo_title" value="${e(l.seo_title)}" maxlength="90">`, e(t('seo_title_hint', { max: C.seo_title_max || 60 })), `<small class="count" data-count="seo_title"></small>`)}
         ${field(t('description'), `<textarea data-l="description" rows="2" maxlength="220">${e(l.description)}</textarea>`, e(t('description_hint')), `<small class="count" data-count="description"></small>`)}
         ${field(t('slug'), `<span class="slug"><span class="slug__base">${e(new URL(L.url, C.site_url || ROOT).href.replace(/^https?:\/\//, ''))}</span><input data-l="slug" value="${e(l.slug)}" autocapitalize="off" spellcheck="false"></span>`, e(t(locked ? 'slug_locked' : 'slug_hint')))}
       </details>
@@ -492,7 +492,8 @@ function renderBlocks() {
 
 function counts() {
   const l = S.post.langs[S.lang];
-  for (const [k, max] of [['seo_title', 60], ['description', 155]]) {
+  // seo_title_max (config.json): when the site adds its name after the title (" - Buenas Design Studio"), less is left
+  for (const [k, max] of [['seo_title', C.seo_title_max || 60], ['description', 155]]) {
     const el = $(`[data-count="${k}"]`);
     if (!el) continue;
     const n = (l[k] || '').length;
