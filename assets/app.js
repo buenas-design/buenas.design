@@ -356,7 +356,7 @@
     const tick = () => {
       frame++;
       el.textContent = chars
-        .map((ch, i) => (!/[a-z]/i.test(ch) || frame > 8 + i * 0.6 ? ch : LETTERS[(Math.random() * 26) | 0]))
+        .map((ch, i) => (!/[a-z]/i.test(ch) || frame > 8 + i * 0.6 ? ch : ch === ch.toLowerCase() ? LETTERS[(Math.random() * 26) | 0].toLowerCase() : LETTERS[(Math.random() * 26) | 0]))
         .join('');
       if (frame < total) requestAnimationFrame(() => setTimeout(tick, 28));
       else el.textContent = final;
