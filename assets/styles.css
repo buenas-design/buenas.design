@@ -1333,3 +1333,51 @@ em .w { padding: 0.4em 0.25em 0.4em 0.08em; margin: -0.4em -0.25em -0.4em -0.08e
 /* no celular os carimbos vêm depois do texto, não entre o título e o texto; o pé do cartão desconta o
    respiro que já sobra dentro do grupo de carimbos, para o espaço embaixo ficar igual ao de cima */
 @media (max-width: 860px) { .guide__left { display: contents; } .guide__stamps { order: 1; width: min(100%, 360px); } .guide { padding-bottom: max(40px, calc(var(--section) * 0.45)); } }
+
+/* ───────── boas-vindas (/br/boas-vindas/, 09/12/2026) ───────── */
+/* check-in: um cartão de embarque largo, os três passos no corpo e o canhoto picotado à direita */
+.w-pass {
+  --notch: 16px;
+  position: relative; display: grid; grid-template-columns: 1fr 110px;
+  border: 1.5px solid var(--purple); border-radius: 22px; background: var(--blush);
+}
+.w-pass::before, .w-pass::after {
+  content: ""; position: absolute; right: 110px; width: calc(var(--notch) * 2); height: var(--notch);
+  translate: 50% 0; background: var(--blush); border: 1.5px solid var(--purple);
+}
+.w-pass::before { top: -1.5px; border-top: 0; border-radius: 0 0 var(--notch) var(--notch); }
+.w-pass::after { bottom: -1.5px; border-bottom: 0; border-radius: var(--notch) var(--notch) 0 0; }
+.w-pass__main { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); }
+.w-pass__step { display: grid; grid-template-columns: auto 1fr; gap: 18px; padding: clamp(28px, 3.4vw, 48px) clamp(22px, 2.6vw, 40px); }
+.w-pass__step + .w-pass__step { border-left: 1.5px dashed color-mix(in srgb, var(--purple) 45%, transparent); }
+.w-pass__n { font: 500 clamp(2.4rem, 3.6vw, 3.4rem)/0.9 var(--f-head); color: var(--coral); }
+.w-pass__step h3 { font: 500 clamp(1.35rem, 1.9vw, 1.7rem)/1.15 var(--f-head); letter-spacing: -0.015em; color: var(--purple); margin-bottom: 10px; }
+.w-pass__step p { font-size: 0.98rem; }
+.w-pass__list { margin-top: 10px; padding-left: 1.1em; display: grid; gap: 4px; font-size: 0.98rem; }
+.w-pass__list li::marker { color: var(--coral); }
+.w-pass__stub { position: relative; display: grid; justify-items: center; align-content: space-between; padding: 30px 0; color: var(--purple); }
+.w-pass__stub::before { content: ""; position: absolute; left: -0.75px; top: calc(var(--notch) + 10px); bottom: calc(var(--notch) + 10px); border-left: 1.5px dashed var(--purple); }
+.w-pass__stub .plane { width: 26px; height: 26px; fill: var(--coral); }
+.w-pass__label { writing-mode: vertical-rl; rotate: 180deg; font: 500 0.98rem/1 var(--f-sans); }
+.w-note { display: flex; align-items: center; gap: 12px; margin-top: 28px; color: var(--purple); font-weight: 500; }
+.w-note .plane { flex: none; width: 20px; height: 20px; fill: var(--coral); }
+.w-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+@media (max-width: 960px) {
+  .w-pass { grid-template-columns: 1fr; }
+  .w-pass::before, .w-pass::after { display: none; }
+  .w-pass__main { grid-template-columns: 1fr; }
+  .w-pass__step + .w-pass__step { border-left: 0; border-top: 1.5px dashed color-mix(in srgb, var(--purple) 45%, transparent); }
+  .w-pass__stub { grid-auto-flow: column; align-items: center; justify-content: space-between; padding: 18px 24px; border-top: 1.5px dashed var(--purple); }
+  .w-pass__stub::before { display: none; }
+  .w-pass__label { writing-mode: horizontal-tb; rotate: 0deg; }
+  .w-pass__stub .barcode { width: 90px; height: 26px; background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px, currentColor 4px 5px, transparent 5px 8px, currentColor 8px 11px, transparent 11px 13px); }
+}
+/* título curto da faixa ("Até o briefing!") numa linha só, também no celular (sem palavra sozinha) */
+.page-welcome .band__title { white-space: nowrap; font-size: clamp(2.3rem, 10vw, 6.6rem); }
+/* roteiro no celular: bolinha numa coluna mais estreita, para o texto respeitar o mesmo recuo das outras caixas
+   ("Apresentação final" fica numa linha só, sem palavra sozinha, e não empurra mais a coluna para fora) */
+@media (max-width: 600px) {
+  .page-welcome .step { grid-template-columns: 32px minmax(0, 1fr); column-gap: 16px; }
+  .page-welcome .steps::before, .page-welcome .steps::after { left: 15px; }
+  .page-welcome .step h3 { font-size: clamp(1.25rem, 5.9vw, 1.5rem); }
+}
